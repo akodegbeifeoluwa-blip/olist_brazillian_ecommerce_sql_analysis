@@ -88,5 +88,4 @@ I analyzed the Olist Brazilian marketplace in MySQL to answer one question: whic
 ## 📂 Repository Structure
 
 - `queries/` — Full SQL script (`olist_analysis.sql`) organized by business question (CTEs, window functions, aggregations)
-- `visuals/` — Charts exported from query outputs (planned)
 - `README.md` — This summary
